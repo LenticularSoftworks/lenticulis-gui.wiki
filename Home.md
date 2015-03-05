@@ -1,5 +1,7 @@
 # Úvod
 
-1. [Popis produktu](O produktu)
-2. [Plány iterací](Plány iterací)
-3. [Důležité odkazy](Odkazy)
++ [Popis produktu](O produktu)
++ [Návrh technické realizace](Technická realizace)
++ [Plány iterací](Plány iterací)
++ [Důležité odkazy](Odkazy)
++ [Tým Lenticular Softworks](Lenticular Softworks)
