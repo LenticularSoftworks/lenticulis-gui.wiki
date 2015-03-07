@@ -15,6 +15,7 @@ Název: Lenticular Softworks
 ### Verze dokumentu
 
 5.3.2015 - verze 1.0 - Základní stanovení specifikace - Autoři: Václav Pelc, Ondřej Pova
+7.3.2015 - verze 1.1 - Úprava dle požadavků zadavatele - Autor: Martin Úbl
 
 # Obsah
 
@@ -42,7 +43,7 @@ Vytvářený software nenavazuje na žádné předchozí aplikace nebo produkty,
 * Volba přednastavených typů lentikulárního obrázku (flip, animace, 2D/3D, obecný)
 * Import obrázku do knihovny v projektu (formáty BMP, JPG, PNG(s podporou průhlednosti), TIF, PSD (s podporou vrstev))
 * Zjištění parametrů načtených obrázků(barevný model, počet bitů na barevný kanál, rozlišení obrázku DPI/DPCM, rozměry)
-* Uložení rozpracované práce do souboru (obrázky, klíčové snímky, operace, vrstvy a složky vrstev), a možnost kdykoliv práci z tohoto souboru obnovit
+* Uložení rozpracované práce do souboru (odkaz na obrázky, klíčové snímky, operace, vrstvy a složky vrstev), a možnost kdykoliv práci z tohoto souboru obnovit
 * Vkládání obrázků (elementů) na plátno do vrstev
 * Přehledná správa vrstev, které představují jednotlivé objekty na plátně
 * Možnost vrstvy seskupit do složek
@@ -51,7 +52,7 @@ Vytvářený software nenavazuje na žádné předchozí aplikace nebo produkty,
 * Podrobnější nastavení animace (klíčové snímky)
 * Interpolace a extrapolace mezi klíčovými snímky (lineárně, kvadraticky, goniometricky a další zabudované)
 * Export obrázku (BMP, JPG, PNG (s podporou průhlednosti), TIF) s umožněním zadání parametrů formátu
-* Volba výstupního DPI, případně absolutních rozměrů obrázku
+* Volba výstupního DPI a absolutních rozměrů obrázku
 * Detekce neplatných vstupů s jednoduchou nápovědou
 
 ## 2.3 Třídy uživatelů
@@ -72,7 +73,7 @@ Načtení zvolených obrázků do knihovny a analýza podle zvoleného nastaven�
 Obrázky, které budou přetaženy na plátno, budou tvořit takzvané vrstvy. S nimi pak lze manipulovat nezávisle, případně bude možné seskupit je do organizačních jednotek zvaných složky. Po seskupení bude možné definovat transformaci pro celou složku.
 Této funkci je přiřazena nejvyšší priorita.
 ### 3.1.2 Události a odpovědi
-Při zahájení projektu uživatel vybere parametry požadovaného výstupu, jako je například orientace lentikulí (vertikální, horizontální, obecný úhel), počet čoček na palec (LPI), počet výsledných obrázků v sekvenci a další.Po zvolení parametrů program zpřístupní načítání jednotlivých obrázků do obrazové knihovny.
+Po spuštění program zpřístupní načítání jednotlivých obrázků do obrazové knihovny.
 Přetažením načteného obrázku z knihovny na plátno bude vytvořena vrstva. Vrstvu lze po plátně posouvat, rotovat ji, škálovat. Všechny tyto funkce budou dostupné z nabídky nástrojů.
 ### 3.1.3 Funkční požadavky
 POŽADAVEK-1: Program umožní načtení obrázků ve formátu BMP, JPG, PNG, TIF, PSD do knihovny v programu. V případě nepodporovaného formátu zobrazí chybovou hlášku.
@@ -98,10 +99,10 @@ POŽADAVEK-2: Program umožní načtení souboru projektu z uživatelem zadané 
 
 ## 3.3 Export návrhu
 ### 3.3.1 Popis a priorita
-Na konci návrhu bude mít uživatel možnost svou práci převést na požadovaný výstup, kterým je posloupnost obrázků určená k dalšímu zpracování jiným nástrojem. Při exportu je také zobrazeno dialogové okno s potvrzením všech parametrů projektu. 
+Na konci návrhu bude mít uživatel možnost svou práci převést na požadovaný výstup, kterým je posloupnost obrázků určená k dalšímu zpracování jiným nástrojem. Při exportu je také zobrazeno dialogové okno s výběrem všech parametrů výstupu, tedy orientace lentikulí, počet snímků, požadované LPI a další parametry. 
 Této funkci je přiřazena vysoká priorita.
 ### 3.3.2 Události a odpovědi
-Při volbě "Exportovat" je uživatel požádán o potvrzení parametrů projektu, a o zadání cesty, kam chce výstup uložit. Program zkontroluje, jestli je cesta platná, a v případě, že ano, provede požadovanou akci. Je zobrazen i průběh ukládání v podobě progress baru.
+Při volbě "Exportovat" je uživatel požádán o zadání parametrů projektu a cesty, kam chce výstup uložit. Program zkontroluje, jestli jsou parametry validní a jestli je cesta platná, a v případě, že ano, provede požadovanou akci. Je zobrazen i průběh ukládání v podobě progress baru.
 ### 3.3.3 Funkční požadavky
 
 POŽADAVEK-1: Program umožní exportovat připravenou práci do posloupnosti obrázků na zadané umístění. Pokud umístění není platné, je uživatel upozorněn.
